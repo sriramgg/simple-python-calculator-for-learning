@@ -1,13 +1,10 @@
 # Simple Python Calculator
 
-A beginner-friendly calculator app made in Python.
+A command-line Python learning project supporting addition, subtraction, multiplication and division. Invalid input and division by zero are handled without a traceback.
 
-## Features
-- Add
-- Subtract
-- Multiply
-- Divide
-
-## Run the app
 ```bash
 python calculator.py
+python -m unittest discover -v
+```
+
+No third-party dependencies are required.
